@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { mockData } from '../mockData';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 import { BarChart3, Zap, Battery, ArrowUp, ArrowDown } from 'lucide-react';
 
 type TimeRange = 'day' | 'month' | 'year';

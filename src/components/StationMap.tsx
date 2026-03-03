@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import * as echarts from 'echarts';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 
 export const StationMap = () => {
   const chartRef = useRef<HTMLDivElement>(null);

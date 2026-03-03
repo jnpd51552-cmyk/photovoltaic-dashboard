@@ -1,6 +1,6 @@
 import React from 'react';
 import { mockData } from '../mockData';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 import { Leaf, Factory, Trees } from 'lucide-react';
 
 export const EmissionCard = () => {

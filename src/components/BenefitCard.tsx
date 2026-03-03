@@ -1,7 +1,7 @@
 import React from 'react';
 import { mockData } from '../mockData';
 import { Coins, TrendingUp, TrendingDown, Zap } from 'lucide-react';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 
 export const BenefitCard = () => {
   return (

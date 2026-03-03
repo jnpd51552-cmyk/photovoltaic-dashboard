@@ -1,6 +1,6 @@
 import React from 'react';
 import { Download, FileSpreadsheet, FileText, FileImage } from 'lucide-react';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 import { exportReport } from '../services/dataService';
 
 export const ExportButton = () => {

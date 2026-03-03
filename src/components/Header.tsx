@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { CloudRain, Wind, Droplets, Sunrise, Sunset } from 'lucide-react';
 import { mockData } from '../mockData';
-import { motion } from 'motion';
+import { motion } from 'motion/react';
 
 export const Header = () => {
   const [currentTime, setCurrentTime] = useState(new Date());
